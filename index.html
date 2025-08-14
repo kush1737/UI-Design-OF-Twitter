@@ -1,0 +1,583 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <link rel="stylesheet" href="src/output.css" />
+  </head>
+  <body class="bg-black text-white">
+    <div class="flex md:container mx-auto">
+      <div class="first w-10 md:w-[70%] ">
+        
+        <div class="sidebar flex items-end sticky top-0">
+          
+          <ul class="flex flex-col text-white md:p-3.5 font-bold">
+            <div class="logo md:m-5 space-y-2 cursor-pointer">
+          <?xml version="1.0" encoding="UTF-8"?>
+          <svg
+            class="w-10 m-auto mr-[106px] "
+            xmlns="http://www.w3.org/2000/svg"
+            viewBox="0 0 24 24"
+            fill="white"
+          >
+            <path
+              d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99
+    21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161
+    17.52h1.833L7.084 4.126H5.117z"
+            />
+          </svg>
+        </div>
+            <li
+              class="flex items-center   md:p-2 space-y-3  space-x-2 hover:bg-gray-950 hover:cursor-pointer hover:rounded-full hover:w-fit"
+            >
+              <svg class="w-9" fill="white" viewBox="0 0 24 24">
+                <path d="M3 12l9-9 9 9h-2v8h-5v-5h-4v5H5v-8H3z" />
+              </svg>
+              <span class="hidden md:block" >Home</span>
+            </li>
+            <li
+              class="flex items-center md:p-2 space-y-3 space-x-2 hover:bg-gray-950 hover:cursor-pointer hover:rounded-full hover:w-fit"
+            >
+              <?xml version="1.0" encoding="UTF-8"?>
+              <svg
+                class="w-9"
+                xmlns="http://www.w3.org/2000/svg"
+                viewBox="0 0 24 24"
+                fill="white"
+              >
+                <path
+                  d="M10.5 3a7.5 7.5 0 0 1 5.823 12.278l4.7 4.7a1 1 0 0 1-1.414 1.414l-4.7-4.7A7.5 7.5 0 1 1 10.5 3zm0 2a5.5 5.5 0 1 0 0 11a5.5 5.5 0 0 0 0-11z"
+                />
+              </svg>
+              <span class="hidden md:block">Explore</span>
+            </li>
+            <li
+              class="flex items-center md:p-2 space-y-3 space-x-2 hover:bg-gray-950 hover:cursor-pointer hover:rounded-full hover:w-fit"
+            >
+              <?xml version="1.0" encoding="UTF-8"?>
+              <svg
+                class="w-9"
+                xmlns="http://www.w3.org/2000/svg"
+                viewBox="0 0 24 24"
+                fill="white"
+              >
+                <!-- Bell Icon -->
+                <path
+                  d="M14 20.5C14 21.3 13.3 22 12.5 22H11.5C10.7 22 10 21.3 10 20.5"
+                  fill="none"
+                  stroke="white"
+                  stroke-width="1.5"
+                  stroke-linecap="round"
+                />
+                <path
+                  d="M18 16V11C18 7.686 15.314 5 12 5S6 7.686 6 11v5L4.5 17.5V18h15v-.5L18 16Z"
+                  fill="none"
+                  stroke="white"
+                  stroke-width="1.5"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                />
+
+                <!-- Notification Badge (white circle) -->
+                <circle cx="17" cy="7" r="4" fill="white" />
+
+                <!-- Notification Number -->
+                <text
+                  x="17"
+                  y="9"
+                  text-anchor="middle"
+                  font-family="Arial, sans-serif"
+                  font-size="6"
+                  fill="black"
+                  font-weight="bold"
+                >
+                  3+
+                </text>
+              </svg>
+
+              <span  class="hidden md:block">Noticfications</span>
+            </li>
+            <li
+              class="flex items-center md:p-2 space-y-3 space-x-2 hover:bg-gray-950 hover:cursor-pointer hover:rounded-full hover:w-fit"
+            >
+              <?xml version="1.0" encoding="UTF-8"?>
+              <svg
+                class="w-9"
+                xmlns="http://www.w3.org/2000/svg"
+                viewBox="0 0 24 24"
+                fill="none"
+              >
+                <!-- Envelope Outline -->
+                <path
+                  d="M3 5C3 3.89543 3.89543 3 5 3H19C20.1046 3 21 3.89543 21 5V19C21 20.1046 20.1046 21 19 21H5C3.89543 21 3 20.1046 3 19V5Z"
+                  stroke="white"
+                  stroke-width="1.5"
+                  fill="none"
+                />
+                <!-- Envelope Flap -->
+                <path
+                  d="M3 5L12 13L21 5"
+                  stroke="white"
+                  stroke-width="1.5"
+                  fill="none"
+                />
+
+                <!-- White Notification Badge -->
+                <circle cx="18" cy="6" r="4" fill="white" />
+
+                <!-- Notification Number -->
+                <text
+                  x="18"
+                  y="8"
+                  text-anchor="middle"
+                  font-family="Arial, sans-serif"
+                  font-size="6"
+                  fill="black"
+                  font-weight="bold"
+                >
+                  2+
+                </text>
+              </svg>
+
+              <span class="hidden md:block">Messages</span>
+            </li>
+            <li
+              class="flex items-center md:p-2 space-y-3 space-x-2 hover:bg-gray-950 hover:cursor-pointer hover:rounded-full hover:w-fit"
+            >
+              <svg
+                class="w-9"
+                xmlns="http://www.w3.org/2000/svg"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="white"
+                stroke-width="2"
+              >
+                <rect x="3" y="3" width="18" height="18" rx="3" ry="3" />
+                <line x1="6" y1="18" x2="18" y2="6" />
+              </svg>
+
+              <span class="hidden md:block">Grok</span>
+            </li>
+            <li
+              class="flex items-center space-y-3 md:p-2 space-x-2 hover:bg-gray-950 hover:cursor-pointer hover:rounded-full hover:w-fit"
+            >
+              <svg
+                class="w-9"
+                xmlns="http://www.w3.org/2000/svg"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="2"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                class="w-9 text-white"
+              >
+                <!-- outer square -->
+                <rect x="2" y="2" width="20" height="20" rx="2" ry="2" />
+
+                <!-- small squares -->
+                <rect x="6" y="7" width="3" height="3" />
+                <rect x="6" y="12" width="3" height="3" />
+                <rect x="6" y="17" width="3" height="3" />
+
+                <!-- lines -->
+                <line x1="11" y1="8.5" x2="18" y2="8.5" />
+                <line x1="11" y1="13.5" x2="18" y2="13.5" />
+                <line x1="11" y1="18.5" x2="18" y2="18.5" />
+              </svg>
+              <span class="hidden md:block">Lists</span>
+            </li>
+            <li
+              class="flex items-center md:p-2 space-y-3 space-x-2 hover:bg-gray-950 hover:cursor-pointer hover:rounded-full hover:w-fit"
+            >
+              <svg
+                class="w-9"
+                xmlns="http://www.w3.org/2000/svg"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="white"
+                stroke-width="2"
+                stroke-linejoin="round"
+                stroke-linecap="round"
+              >
+                <path d="M6 4h12v16l-6-4-6 4V4z" />
+              </svg>
+              <span class="hidden md:block">Bookmarks</span>
+            </li>
+            <li
+              class="flex items-center space-y-3 md:p-2 space-x-2 hover:bg-gray-950 hover:cursor-pointer hover:rounded-full hover:w-fit"
+            >
+              <svg
+                class="w-9"
+                xmlns="http://www.w3.org/2000/svg"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="white"
+                stroke-width="2"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+              >
+                <!-- Center person -->
+                <circle cx="12" cy="8" r="3" />
+                <path d="M5 21v-2a4 4 0 0 1 4-4h6a4 4 0 0 1 4 4v2" />
+                <!-- Left person -->
+                <circle cx="6" cy="11" r="2" />
+                <path d="M2 21v-1a3 3 0 0 1 3-3h2" />
+                <!-- Right person -->
+                <circle cx="18" cy="11" r="2" />
+                <path d="M22 21v-1a3 3 0 0 0-3-3h-2" />
+              </svg>
+              <span class="hidden md:block">Communities</span>
+            </li>
+            <li
+              class="flex items-center md:p-2  space-y-3 space-x-2 hover:bg-gray-950 hover:cursor-pointer hover:rounded-full hover:w-fit"
+            >
+              <?xml version="1.0" encoding="UTF-8"?>
+              <svg
+                class="w-9"
+                xmlns="http://www.w3.org/2000/svg"
+                viewBox="0 0 24 24"
+                fill="white"
+              >
+                <path
+                  d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99
+    21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161
+    17.52h1.833L7.084 4.126H5.117z"
+                />
+              </svg>
+              <span class="hidden md:block">Premium</span>
+            </li>
+            <li
+              class="flex items-center md:p-2 space-y-3 space-x-2 hover:bg-gray-950 hover:cursor-pointer hover:rounded-full hover:w-fit"
+            >
+              <svg
+                class="w-9"
+                xmlns="http://www.w3.org/2000/svg"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="white"
+                stroke-width="2"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+              >
+                <circle cx="12" cy="7" r="4" />
+                <path d="M5.5 21a7 7 0 0 1 13 0" />
+              </svg>
+              <span class="hidden md:block">Profile</span>
+            </li>
+            <li
+              class="flex items-center md:p-2 space-y-3 space-x-2 hover:bg-gray-950 hover:cursor-pointer hover:rounded-full hover:w-fit"
+            >
+              <svg
+                class="w-9"
+                xmlns="http://www.w3.org/2000/svg"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="white"
+                stroke-width="2"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+              >
+                <circle cx="12" cy="12" r="10" />
+                <circle cx="6" cy="12" r="1.5" fill="white" />
+                <circle cx="12" cy="12" r="1.5" fill="white" />
+                <circle cx="18" cy="12" r="1.5" fill="white" />
+              </svg>
+              <span class="hidden md:block">More</span>
+            </li>
+            <li>
+              <button class="bg-[#1DA1F2] rounded-full p-2 pl-17 pr-17 my-4 text-xl hidden md:block">Post</button>
+              <button class="md:hidden bg-[#1DA1F2] rounded-full p-2  my-4 text-xl">
+                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="black">
+  <path d="M3 21v-3l12.06-12.06 3 3L6 21H3zm2.12-1h1.17L17 8.29 15.71 7 6.29 16.42v1.17zM14.06 4l2 2 1.94-1.94-2-2L14.06 4z"/>
+</svg>
+
+              </button>
+
+            </li>
+          </ul>
+        </div>
+      </div>
+      <div class="sec md:w-full w-[90%] border-[1px] border-x-gray-600 border-y-black  ">
+        <div class="flex justify-around items-center relative">
+          <div class="line absolute w-16 rounded-full h-1 bg-blue-800 bottom-0 left-19.5"></div>
+         <div class="hover:cursor-pointer hover:bg-gray-800 p-4 w-1/2 flex justify-center"><h1 class="font-bold text-lg">For You</h1></div> 
+         <div class="hover:cursor-pointer hover:bg-gray-800 p-4 w-1/2 flex justify-center"> <h1  class="font-bold text-lg">Following</h1></div>
+         <div class="div mx-2.5 sticky top-0"> <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none">
+  <!-- Ring -->
+  <circle cx="12" cy="12" r="10" stroke="white" stroke-width="2" />
+  
+  <!-- Vertical bar of plus -->
+  <rect x="11" y="7" width="2" height="10" fill="white" />
+  
+  <!-- Horizontal bar of plus -->
+  <rect x="7" y="11" width="10" height="2" fill="white" />
+</svg>
+
+</div>
+
+
+        </div>
+        <div class="w-full bg-gray-700 h-[1px]"></div>
+        <div class="pro flex  p-3  ">
+          <svg
+                class="w-9 mx-2 mt-[-82px]"
+                xmlns="http://www.w3.org/2000/svg"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="white"
+                stroke-width="2"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+              >
+                <circle cx="12" cy="7" r="4" />
+                <path d="M5.5 21a7 7 0 0 1 13 0" />
+              </svg>
+            <div class="w-full">
+              <input type="text" placeholder="What's happening?!"  class="bg-transparent text-xl p-4 outline-none border-none text-white w-full placeholder-white  hover:cursor-pointer">
+            <div class="flex items-center ml-3 gap-1.5">
+              <?xml version="1.0" encoding="UTF-8"?>
+
+         <svg class="hover:cursor-pointer"
+    xmlns="http://www.w3.org/2000/svg" 
+    width="24" 
+    height="24" 
+    viewBox="0 0 24 24" 
+    fill="#1DA1F2"
+>
+    <path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10
+             10-4.48 10-10S17.52 2 12 2zm6.93 6h-3.09a13.097 13.097 0 0 0-1.14-3.44
+             8.063 8.063 0 0 1 4.23 3.44zM12 4c.96 1.2 1.69 2.87 2.1 4.8H9.9C10.31 6.87 
+             11.04 5.2 12 4zM4.98 14a7.97 7.97 0 0 1 0-4h3.04a15.632 15.632 0 0 0 0 4H4.98zm1.79 
+             2h3.09c.28 1.24.72 2.39 1.28 3.31A8.063 8.063 0 0 1 6.77 16zM6.77 8a8.063 8.063 0 0 1 
+             3.37-3.31C9.58 5.61 9.14 6.76 8.86 8H6.77zm5.23 12c-.96-1.2-1.69-2.87-2.1-4.8h4.2c-.41 
+             1.93-1.14 3.6-2.1 4.8zm2.23-6H9.77a13.63 13.63 0 0 1 0-4h4.46c.21.65.34 1.31.38 2s-.04 
+             1.35-.38 2zm.93 5.31c.56-.92 1-2.07 1.28-3.31h3.09a8.063 8.063 0 0 1-4.37 3.31zm1.51-5.31a15.632 
+             15.632 0 0 0 0-4h3.04a7.97 7.97 0 0 1 0 4h-3.04z"/>
+</svg>
+<span class="text-[#1DA1F2] hover:cursor-pointer font-bold">Everyone Can Reply</span>
+</div>
+<div class="w-[96.7%] h-[2px] bg-white mt-3.5"></div>
+<div class="flex justify-between">
+<div class="i flex gap-1.5 mt-2.5">
+  <svg class="hover:cursor-pointer" xmlns="http://www.w3.org/2000/svg" width="24" height="24" fill="#1DA1F2" viewBox="0 0 24 24">
+  <path d="M21 19V5c0-1.1-.9-2-2-2H5C3.9 3 3 3.9 3 5v14c0 1.1.9 2 2 2h14c1.1 0 2-.9 2-2zM5 5h14v6l-2.5-2.5-3.5 3.51L10 9l-5 5V5zm0 14v-1.17l5-5 3.5 3.5 3.5-3.51L19 15.83V19H5z"/>
+</svg>
+<svg class="hover:cursor-pointer" xmlns="http://www.w3.org/2000/svg" width="24" height="24" fill="#1DA1F2" viewBox="0 0 24 24">
+  <rect x="2" y="4" width="20" height="16" rx="2" ry="2" fill="#1DA1F2"/>
+  <text x="6" y="16" font-size="8" fill="#fff" font-family="Arial, sans-serif">GIF</text>
+</svg>
+<svg class="hover:cursor-pointer" xmlns="http://www.w3.org/2000/svg" width="24" height="24" fill="#1DA1F2" viewBox="0 0 24 24">
+  <path d="M7 11H5v10h2V11zm6-6h-2v16h2V5zm6 10h-2v6h2v-6z"/>
+</svg>
+<svg class="hover:cursor-pointer" xmlns="http://www.w3.org/2000/svg" width="24" height="24" fill="#1DA1F2" viewBox="0 0 24 24">
+  <circle cx="12" cy="12" r="10"/>
+  <circle cx="9" cy="10" r="1.2" fill="#fff"/>
+  <circle cx="15" cy="10" r="1.2" fill="#fff"/>
+  <path d="M8 15c1 1.5 3 2 4 2s3-.5 4-2" fill="none" stroke="#fff" stroke-width="1.5" stroke-linecap="round"/>
+</svg>
+<svg class="hover:cursor-pointer" xmlns="http://www.w3.org/2000/svg" width="24" height="24" fill="#1DA1F2" viewBox="0 0 24 24">
+  <path d="M12 2C8.1 2 5 5.1 5 9c0 5.2 7 13 7 13s7-7.8 7-13c0-3.9-3.1-7-7-7zm0 9.5c-1.4 0-2.5-1.1-2.5-2.5S10.6 6.5 12 6.5s2.5 1.1 2.5 2.5S13.4 11.5 12 11.5z"/>
+</svg>
+
+</div>
+<div class="post ">
+  <button class="bg-[#1DA1F2] rounded-full p-1.5 pl-5 pr-5 mt-1.5 font-bold hover:cursor-pointer">Post</button>
+</div>
+
+</div>
+</div>
+</div>
+<div class="w-full bg-gray-600 h-[3px]"></div>
+<div class="pos">
+  <div class="post">
+    <div class="flex">
+    <div class="im w-9 mx-2 my-2.5">
+      <img class="rounded-full" src="data:image/jpeg;base64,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"
+" alt="image">
+    </div>
+    <div class="con my-2.5">
+      <span class="font-bold hover:underline hover:cursor-pointer">Virat RCB</span>
+      <span class="text-gray-500">@Rcb .7h</span>
+      <div>Lengend Bro!!</div>
+      <div class=" md:m-2 mr-[14px]">
+        <img class="rounded-xl" src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS0MPzKtpD3M1oxPgi00JhYlDl26bCrKqsrxBzvD_rHo7dFPefrnERbCmrk9EsiRYpRYvlyWDxedKebjhGtv2VMAaRpJMeIt5DBCfm_0gIJ" alt="">
+      </div>
+      </div>
+      
+    </div>
+    <div class="icons flex">
+      <div class="icon flex  items-center md:mx-13 mx-1 my-[-12px] md:gap-2.5 gap-1.5 text-gray-500">
+      <div class="flex justify-center items-center  hover:cursor-pointer hover:text-blue-600 hover:bg-gray-700 hover:rounded-full md:p-3 ">
+        <svg class="hover:cursor-pointer" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" xmlns="http://www.w3.org/2000/svg" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+  <path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/>
+</svg><span>12.12k</span>
+</div>
+<div class="flex justify-center items-center gap-1  hover:cursor-pointer hover:text-green-600 hover:bg-gray-700 hover:rounded-full md:p-3" >
+<svg class="hover:cursor-pointer" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" xmlns="http://www.w3.org/2000/svg">
+  <path d="M17 1l4 4-4 4M21 5H8a4 4 0 0 0-4 4v2M7 23l-4-4 4-4M3 19h13a4 4 0 0 0 4-4v-2" stroke-width="1.5"/>
+</svg><span>456.89k</span>
+</div>
+<div class="flex justify-center items-center  gap-1  hover:cursor-pointer hover:text-red-600 hover:bg-gray-700 hover:rounded-full md:p-3" >
+      <svg class="hover:cursor-pointer" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" xmlns="http://www.w3.org/2000/svg" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+  <path d="M12 21c-4.5-4.5-7-7.5-7-10.5 0-3 2.5-5.5 5.5-5.5 1.5 0 2.9.7 3.5 1.8 0.6-1.1 2-1.8 3.5-1.8 3 0 5.5 2.5 5.5 5.5 0 3-2.5 6-7 10.5z"/>
+</svg><span>346.67M</span>
+</div>
+<div class="flex justify-center items-center gap-1  hover:cursor-pointer hover:text-blue-600 hover:bg-gray-700 hover:rounded-full md:p-3" >
+<svg class="hover:cursor-pointer" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" xmlns="http://www.w3.org/2000/svg">
+  <path d="M1 12s4-7 11-7 11 7 11 7-4 7-11 7S1 12 1 12z" stroke-width="1.5"/>
+  <circle cx="12" cy="12" r="3" stroke-width="1.5"/>
+</svg><span>589.12M</span>
+</div>
+</div>
+<div class="ic flex gap-1.5 mx-2 text-gray-500">
+<svg class="hover:cursor-pointer hidden md:block" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" xmlns="http://www.w3.org/2000/svg" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+  <path d="M6 3h12a1 1 0 0 1 1 1v17l-7-4-7 4V4a1 1 0 0 1 1-1z"/>
+</svg>
+
+              <svg class="hover:cursor-pointer hidden md:block" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" xmlns="http://www.w3.org/2000/svg">
+  <path d="M4 12v7a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-7M16 6l-4-4-4 4M12 2v13" stroke-width="1.5"/>
+</svg>
+
+</div>
+
+
+</div>
+</div>
+
+<div class="w-full h-[1px] bg-gray-600 my-4"></div>
+</div>
+<div class="pos">
+  <div class="post">
+    <div class="flex">
+    <div class="im w-9 mx-2 my-2.5">
+      <img class="rounded-full" src="data:image/jpeg;base64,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"
+" alt="image">
+    </div>
+    <div class="con my-2.5">
+      <span class="font-bold hover:underline hover:cursor-pointer">Virat RCB</span>
+      <span class="text-gray-500">@Rcb .7h</span>
+      <div>Lengend Bro!!</div>
+      <div class="m-2 md:m-2 mr-[14px]">
+        <img class="rounded-xl" src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS0MPzKtpD3M1oxPgi00JhYlDl26bCrKqsrxBzvD_rHo7dFPefrnERbCmrk9EsiRYpRYvlyWDxedKebjhGtv2VMAaRpJMeIt5DBCfm_0gIJ" alt="">
+      </div>
+      </div>
+      
+    </div>
+    <div class="icons flex">
+      <div class="icon flex  items-center md:mx-13 mx-1 my-[-12px] md:gap-2.5 gap-1.5 text-gray-500">
+      <div class="flex justify-center items-center  hover:cursor-pointer hover:text-blue-600 hover:bg-gray-700 hover:rounded-full md:p-3 ">
+        <svg class="hover:cursor-pointer" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" xmlns="http://www.w3.org/2000/svg" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+  <path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/>
+</svg><span>12.12k</span>
+</div>
+<div class="flex justify-center items-center gap-1  hover:cursor-pointer hover:text-green-600 hover:bg-gray-700 hover:rounded-full md:p-3" >
+<svg class="hover:cursor-pointer" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" xmlns="http://www.w3.org/2000/svg">
+  <path d="M17 1l4 4-4 4M21 5H8a4 4 0 0 0-4 4v2M7 23l-4-4 4-4M3 19h13a4 4 0 0 0 4-4v-2" stroke-width="1.5"/>
+</svg><span>456.89k</span>
+</div>
+<div class="flex justify-center items-center  gap-1  hover:cursor-pointer hover:text-red-600 hover:bg-gray-700 hover:rounded-full md:p-3" >
+      <svg class="hover:cursor-pointer" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" xmlns="http://www.w3.org/2000/svg" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+  <path d="M12 21c-4.5-4.5-7-7.5-7-10.5 0-3 2.5-5.5 5.5-5.5 1.5 0 2.9.7 3.5 1.8 0.6-1.1 2-1.8 3.5-1.8 3 0 5.5 2.5 5.5 5.5 0 3-2.5 6-7 10.5z"/>
+</svg><span>346.67M</span>
+</div>
+<div class="flex justify-center items-center gap-1  hover:cursor-pointer hover:text-blue-600 hover:bg-gray-700 hover:rounded-full md:p-3" >
+<svg class="hover:cursor-pointer" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" xmlns="http://www.w3.org/2000/svg">
+  <path d="M1 12s4-7 11-7 11 7 11 7-4 7-11 7S1 12 1 12z" stroke-width="1.5"/>
+  <circle cx="12" cy="12" r="3" stroke-width="1.5"/>
+</svg><span>589.12M</span>
+</div>
+</div>
+<div class="ic flex gap-1.5 mx-2 text-gray-500">
+<svg class="hover:cursor-pointer hidden md:block" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" xmlns="http://www.w3.org/2000/svg" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+  <path d="M6 3h12a1 1 0 0 1 1 1v17l-7-4-7 4V4a1 1 0 0 1 1-1z"/>
+</svg>
+
+              <svg class="hover:cursor-pointer hidden md:block" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" xmlns="http://www.w3.org/2000/svg">
+  <path d="M4 12v7a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-7M16 6l-4-4-4 4M12 2v13" stroke-width="1.5"/>
+</svg>
+
+</div>
+
+
+</div>
+</div>
+
+</div>
+
+<div class="w-full h-[1px] bg-gray-600 my-4"></div>
+      </div>
+      
+       
+      <div class="thir w-full hidden md:block">
+        <div
+          class="flex m-3.5 items-center gap-3 w-[70%] p-3 rounded-full bg-gray-950"
+        >
+          <svg
+            xmlns="http://www.w3.org/2000/svg"
+            viewBox="0 0 24 24"
+            width="24"
+            height="24"
+            fill="white"
+          >
+            <path
+              d="M10.5 3a7.5 7.5 0 0 1 5.917 12.155l4.214 4.214a1 1 0 0 1-1.414 1.414l-4.214-4.214A7.5 7.5 0 1 1 10.5 3zm0 2a5.5 5.5 0 1 0 0 11a5.5 5.5 0 0 0 0-11z"
+            />
+          </svg>
+          <input
+            type="text"
+            placeholder="search"
+            class="bg-transparent outline-none border-none text-white w-full placeholder-white"
+          />
+        </div>
+        <div
+          class="bg-gray-950  text-white border-gray-900 outer-gray border-1 m-3.5 w-[72%]  rounded-2xl p-2"
+        >
+          <h1 class="text-2xl font-bold ml-2">Subscribe To Premium</h1>
+          <p class="pt-2 ml-2">
+            Subscribe to unlock New Features and if <br />
+            eligible,recieves a Share of Ads Revenue
+          </p>
+          <button
+            class="rounded-full p-1.5 pl-5 pr-5 font-bold mt-2.5 ml-3.5 bg-blue-600 hover:cursor-pointer"
+          >
+            Subscribe
+          </button>
+        </div>
+        <div
+          class="what bg-gray-950 text-white  border-gray-900 outer-gray border-1 m-3.5 w-[72%]  rounded-2xl p-2"
+        >
+          <h1 class="text-2xl font-bold ml-3">What's happening</h1>
+          <div class="ml-3 mt-5 gap-12">
+            <h2 class="text-1xl font-bold">Fashion weeks</h2>
+            <span class="text-gray-800">Fashion .live</span>
+          </div>
+          <div class="items m-2.5 p-1.5">
+            <div class="hover:cursor-pointer hover:bg-gray-700 pt-2">
+              <span class="text-gray-800">Trending In India</span>
+              <h1 class="font-bold text-xl">#Missile Attack</h1>
+              <span class="text-gray-800">40.23k views</span>
+            </div>
+            <div class="hover:cursor-pointer hover:bg-gray-700 pt-3.5">
+              <span class="text-gray-800">India Vs Us </span>
+              <h1 class="font-bold text-xl">#Tariff On India Around 50%</h1>
+              <span class="text-gray-800">104.23k views</span>
+            </div>
+            <div class="hover:cursor-pointer hover:bg-gray-700 pt-3.5">
+              <span class="text-gray-800">Russia and India </span>
+              <h1 class="font-bold text-xl">
+                #Russia Has Strong Bonding With India
+              </h1>
+              <span class="text-gray-800">104.23M views</span>
+            </div>
+          </div>
+        </div>
+        <div
+          class="bg-gray-950 text-white border-gray-900 outer-gray border-1 m-3.5 w-[72%]  rounded-2xl p-2"
+        >
+          <h1 class="text-2xl font-bold ml-2">Who to Follow</h1>
+      </div>
+    </div>
+  </body>
+</html>
